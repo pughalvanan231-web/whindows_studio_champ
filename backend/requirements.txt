@@ -1,0 +1,31 @@
+# Web Framework & Utils
+Flask
+Flask-SQLAlchemy
+Flask-JWT-Extended
+Flask-CORS
+Flask-Migrate
+PyMySQL
+cryptography
+bcrypt
+python-dotenv
+Werkzeug
+marshmallow
+marshmallow-sqlalchemy
+requests
+exifread
+piexif
+
+# Machine Learning & Computer Vision
+deepface
+tensorflow==2.10.0          # Windows compatible
+opencv-python==4.9.0.80     # compatible with numpy 1.26.x
+numpy==1.26.4               # compatible with tensorflow 2.10.0
+Pillow
+scikit-learn
+matplotlib
+seaborn
+pandas
+
+# Special Handling (Usually requires build tools)
+face-recognition
+cmake
